@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sfc="https://9gy8cy6bkd-commits.github.io/affiches-sevres/ns" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Sèvres F.C. 92 · Planning du week-end</title>
+  <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+  <atom:link href="https://9gy8cy6bkd-commits.github.io/affiches-sevres/planning.xml" rel="self" type="application/rss+xml"/>
+  <description>Matchs et séances du Sèvres F.C. 92 · 19-21 décembre 2026</description>
+  <language>fr-fr</language>
+  <lastBuildDate>Fri, 18 Dec 2026 09:46:17 +0000</lastBuildDate>
+  <image><url>https://9gy8cy6bkd-commits.github.io/affiches-sevres/logo.png</url><title>Sèvres F.C. 92</title><link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link></image>
+  <item>
+    <title>12h30 · U14 B – AS FONTENAY-AUX-ROSES</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-u14b</guid>
+    <pubDate>Sat, 19 Dec 2026 12:30:00 +0100</pubDate>
+    <category>U14 B</category>
+    <description>Samedi 19 décembre à 12h30 · Amical · Match amical · 12h30 à 14h30 · Stade des Fontaines · Sèvres</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-samedi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-19</sfc:date>
+    <sfc:heure>12h30</sfc:heure>
+    <sfc:equipe>U14 B</sfc:equipe>
+    <sfc:adversaire>AS FONTENAY-AUX-ROSES</sfc:adversaire>
+    <sfc:type>Amical</sfc:type>
+    <sfc:competition>Match amical · 12h30 à 14h30</sfc:competition>
+    <sfc:lieu>Stade des Fontaines · Sèvres</sfc:lieu>
+  </item>
+  <item>
+    <title>15h · U14 C – BOULOGNE BIL. AC 22</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-u14c</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 +0100</pubDate>
+    <category>U14 C</category>
+    <description>Samedi 19 décembre à 15h · Domicile · Coupe des Hauts-de-Seine U14 · Poule A · Stade des Fontaines · Sèvres</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-samedi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-19</sfc:date>
+    <sfc:heure>15h</sfc:heure>
+    <sfc:equipe>U14 C</sfc:equipe>
+    <sfc:adversaire>BOULOGNE BIL. AC 22</sfc:adversaire>
+    <sfc:type>Domicile</sfc:type>
+    <sfc:competition>Coupe des Hauts-de-Seine U14 · Poule A</sfc:competition>
+    <sfc:lieu>Stade des Fontaines · Sèvres</sfc:lieu>
+  </item>
+  <item>
+    <title>15h15 · U14 A – NANTERRE ES 23</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-u14a</guid>
+    <pubDate>Sat, 19 Dec 2026 15:15:00 +0100</pubDate>
+    <category>U14 A</category>
+    <description>Samedi 19 décembre à 15h15 · Extérieur · Coupe des Hauts-de-Seine U14 · Poule A · Stade Gabriel Péri n°2 · Nanterre</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-samedi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-19</sfc:date>
+    <sfc:heure>15h15</sfc:heure>
+    <sfc:equipe>U14 A</sfc:equipe>
+    <sfc:adversaire>NANTERRE ES 23</sfc:adversaire>
+    <sfc:type>Extérieur</sfc:type>
+    <sfc:competition>Coupe des Hauts-de-Seine U14 · Poule A</sfc:competition>
+    <sfc:lieu>Stade Gabriel Péri n°2 · Nanterre</sfc:lieu>
+  </item>
+  <item>
+    <title>17h · Foot Loisirs</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-fl</guid>
+    <pubDate>Sat, 19 Dec 2026 17:00:00 +0100</pubDate>
+    <category>Foot Loisirs</category>
+    <description>Samedi 19 décembre à 17h · Séance · Entraînement · 17h à 18h30 · Stade Marcel Bec · Meudon</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-samedi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-19</sfc:date>
+    <sfc:heure>17h</sfc:heure>
+    <sfc:equipe>Foot Loisirs</sfc:equipe>
+    <sfc:adversaire></sfc:adversaire>
+    <sfc:type>Séance</sfc:type>
+    <sfc:competition>Entraînement · 17h à 18h30</sfc:competition>
+    <sfc:lieu>Stade Marcel Bec · Meudon</sfc:lieu>
+  </item>
+  <item>
+    <title>17h30 · Séniors F à 8 – VOISINS F.C. 2</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-sf8</guid>
+    <pubDate>Sat, 19 Dec 2026 17:30:00 +0100</pubDate>
+    <category>Séniors F à 8</category>
+    <description>Samedi 19 décembre à 17h30 · Domicile · Critérium Séniors F à 8 · Poule A · Stade des Fontaines · Sèvres</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-samedi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-19</sfc:date>
+    <sfc:heure>17h30</sfc:heure>
+    <sfc:equipe>Séniors F à 8</sfc:equipe>
+    <sfc:adversaire>VOISINS F.C. 2</sfc:adversaire>
+    <sfc:type>Domicile</sfc:type>
+    <sfc:competition>Critérium Séniors F à 8 · Poule A</sfc:competition>
+    <sfc:lieu>Stade des Fontaines · Sèvres</sfc:lieu>
+  </item>
+  <item>
+    <title>18h · Séniors F – SURESNES JS 1</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-sf</guid>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 +0100</pubDate>
+    <category>Séniors F</category>
+    <description>Samedi 19 décembre à 18h · Extérieur · Séniors Féminines R3 · Poule B · Stade Maurice Hubert n°1 · Rueil-Malmaison</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-samedi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-19</sfc:date>
+    <sfc:heure>18h</sfc:heure>
+    <sfc:equipe>Séniors F</sfc:equipe>
+    <sfc:adversaire>SURESNES JS 1</sfc:adversaire>
+    <sfc:type>Extérieur</sfc:type>
+    <sfc:competition>Séniors Féminines R3 · Poule B</sfc:competition>
+    <sfc:lieu>Stade Maurice Hubert n°1 · Rueil-Malmaison</sfc:lieu>
+  </item>
+  <item>
+    <title>19h30 · U18 A – NEUILLY O. 21</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-u18a</guid>
+    <pubDate>Sat, 19 Dec 2026 19:30:00 +0100</pubDate>
+    <category>U18 A</category>
+    <description>Samedi 19 décembre à 19h30 · Domicile · U18 D1 · Poule A · Stade des Fontaines · Sèvres</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-samedi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-19</sfc:date>
+    <sfc:heure>19h30</sfc:heure>
+    <sfc:equipe>U18 A</sfc:equipe>
+    <sfc:adversaire>NEUILLY O. 21</sfc:adversaire>
+    <sfc:type>Domicile</sfc:type>
+    <sfc:competition>U18 D1 · Poule A</sfc:competition>
+    <sfc:lieu>Stade des Fontaines · Sèvres</sfc:lieu>
+  </item>
+  <item>
+    <title>9h · Vétérans A – VILLENEUVE GARENNE 32</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-va</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+    <category>Vétérans A</category>
+    <description>Dimanche 20 décembre à 9h · Extérieur · Anciens D1 · Poule A · Stade Philippe Cattiau n°1 · Villeneuve-la-Garenne</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-dimanche-lundi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-20</sfc:date>
+    <sfc:heure>9h</sfc:heure>
+    <sfc:equipe>Vétérans A</sfc:equipe>
+    <sfc:adversaire>VILLENEUVE GARENNE 32</sfc:adversaire>
+    <sfc:type>Extérieur</sfc:type>
+    <sfc:competition>Anciens D1 · Poule A</sfc:competition>
+    <sfc:lieu>Stade Philippe Cattiau n°1 · Villeneuve-la-Garenne</sfc:lieu>
+  </item>
+  <item>
+    <title>10h · Vétérans +45 – Rouges - Bleus</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-v45</guid>
+    <pubDate>Sun, 20 Dec 2026 10:00:00 +0100</pubDate>
+    <category>Vétérans +45</category>
+    <description>Dimanche 20 décembre à 10h · Amical · Match interne · 10h · Stade des Fontaines · Sèvres</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-dimanche-lundi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-20</sfc:date>
+    <sfc:heure>10h</sfc:heure>
+    <sfc:equipe>Vétérans +45</sfc:equipe>
+    <sfc:adversaire>Rouges - Bleus</sfc:adversaire>
+    <sfc:type>Amical</sfc:type>
+    <sfc:competition>Match interne · 10h</sfc:competition>
+    <sfc:lieu>Stade des Fontaines · Sèvres</sfc:lieu>
+  </item>
+  <item>
+    <title>11h30 · U16 A – SURESNES JS 21</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-u16a</guid>
+    <pubDate>Sun, 20 Dec 2026 11:30:00 +0100</pubDate>
+    <category>U16 A</category>
+    <description>Dimanche 20 décembre à 11h30 · Domicile · U16 D1 · Poule A · Stade des Fontaines · Sèvres</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-dimanche-lundi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-20</sfc:date>
+    <sfc:heure>11h30</sfc:heure>
+    <sfc:equipe>U16 A</sfc:equipe>
+    <sfc:adversaire>SURESNES JS 21</sfc:adversaire>
+    <sfc:type>Domicile</sfc:type>
+    <sfc:competition>U16 D1 · Poule A</sfc:competition>
+    <sfc:lieu>Stade des Fontaines · Sèvres</sfc:lieu>
+  </item>
+  <item>
+    <title>12h30 · U18 B – SURESNES JS 23</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-u18b</guid>
+    <pubDate>Sun, 20 Dec 2026 12:30:00 +0100</pubDate>
+    <category>U18 B</category>
+    <description>Dimanche 20 décembre à 12h30 · Extérieur · Coupe des Hauts-de-Seine U18 · Poule A · Stade Maurice Hubert n°1 · Rueil-Malmaison</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-dimanche-lundi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-20</sfc:date>
+    <sfc:heure>12h30</sfc:heure>
+    <sfc:equipe>U18 B</sfc:equipe>
+    <sfc:adversaire>SURESNES JS 23</sfc:adversaire>
+    <sfc:type>Extérieur</sfc:type>
+    <sfc:competition>Coupe des Hauts-de-Seine U18 · Poule A</sfc:competition>
+    <sfc:lieu>Stade Maurice Hubert n°1 · Rueil-Malmaison</sfc:lieu>
+  </item>
+  <item>
+    <title>13h · U16 B – CHAVILLE FC 22</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-u16b</guid>
+    <pubDate>Sun, 20 Dec 2026 13:00:00 +0100</pubDate>
+    <category>U16 B</category>
+    <description>Dimanche 20 décembre à 13h · Extérieur · Coupe des Hauts-de-Seine U16 · Poule A · Stade Jean Jaurès · Chaville</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-dimanche-lundi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-20</sfc:date>
+    <sfc:heure>13h</sfc:heure>
+    <sfc:equipe>U16 B</sfc:equipe>
+    <sfc:adversaire>CHAVILLE FC 22</sfc:adversaire>
+    <sfc:type>Extérieur</sfc:type>
+    <sfc:competition>Coupe des Hauts-de-Seine U16 · Poule A</sfc:competition>
+    <sfc:lieu>Stade Jean Jaurès · Chaville</sfc:lieu>
+  </item>
+  <item>
+    <title>15h · Séniors B – VILLE D'AVRAY US 1</title>
+    <link>https://9gy8cy6bkd-commits.github.io/affiches-sevres/</link>
+    <guid isPermaLink="false">sevresfc92-2026-12-19-sb</guid>
+    <pubDate>Sun, 20 Dec 2026 15:00:00 +0100</pubDate>
+    <category>Séniors B</category>
+    <description>Dimanche 20 décembre à 15h · Extérieur · Coupe des Hauts-de-Seine Séniors · Poule A · Stade Municipal · Ville-d'Avray</description>
+    <enclosure url="https://9gy8cy6bkd-commits.github.io/affiches-sevres/img/2026-12-19-dimanche-lundi.jpg" type="image/jpeg" length="0"/>
+    <sfc:date>2026-12-20</sfc:date>
+    <sfc:heure>15h</sfc:heure>
+    <sfc:equipe>Séniors B</sfc:equipe>
+    <sfc:adversaire>VILLE D'AVRAY US 1</sfc:adversaire>
+    <sfc:type>Extérieur</sfc:type>
+    <sfc:competition>Coupe des Hauts-de-Seine Séniors · Poule A</sfc:competition>
+    <sfc:lieu>Stade Municipal · Ville-d'Avray</sfc:lieu>
+  </item>
+</channel>
+</rss>
